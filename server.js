@@ -26,10 +26,15 @@ function clean(value, max = 200) { return typeof value === 'string' ? value.trim
 
 async function saveLead(lead) {
   if (process.env.MONGODB_URI) {
-    await connectMongo();
-    if (!leadsCollection) throw new Error('MongoDB connection is not available.');
-    const result = await leadsCollection.insertOne(lead);
-    return result.insertedId.toString();
+    try {
+      await connectMongo();
+      if (!leadsCollection) throw new Error('MongoDB connection is not available.');
+      const result = await leadsCollection.insertOne(lead);
+      return result.insertedId.toString();
+    } catch (error) {
+      if (process.env.VERCEL) throw error;
+      console.error('MongoDB unavailable; saving lead locally:', error.message);
+    }
   }
   if (process.env.VERCEL) throw new Error('MONGODB_URI must be configured to store leads on Vercel.');
   fs.mkdirSync(DATA_DIR, { recursive: true });
@@ -43,16 +48,41 @@ async function saveLead(lead) {
 }
 
 app.post('/api/leads', async (req, res) => {
-  const name = clean(req.body.name, 120);
+  const name = clean(req.body.agentName || req.body.name, 120);
+  const agentId = clean(req.body.agentId, 80);
+  const agentEmail = clean(req.body.agentEmail || req.body.email, 254).toLowerCase();
+  const agentPhone = clean(req.body.agentPhone || req.body.phone, 40);
+  const candidateName = clean(req.body.candidateName, 120);
+  const candidateEmail = clean(req.body.candidateEmail, 254).toLowerCase();
+  const candidatePhone = clean(req.body.candidatePhone, 40);
+  const country = clean(req.body.country, 120);
+  const education = clean(req.body.education, 160);
+  const experience = clean(req.body.experience, 160);
+  const preferredService = clean(req.body.preferredService || req.body.interest, 160);
+  const notes = clean(req.body.notes, 2000);
   const email = clean(req.body.email, 254).toLowerCase();
   const phone = clean(req.body.phone, 40);
   const company = clean(req.body.company, 160);
   const interest = clean(req.body.interest, 100);
   const consent = req.body.consent === true || req.body.consent === 'on';
-  if (!name || !email || !phone || !interest || !consent) return res.status(400).json({ error: 'Please complete all required fields and agree to be contacted.' });
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ error: 'Please enter a valid email address.' });
-  if (phone.replace(/\D/g, '').length < 7) return res.status(400).json({ error: 'Please enter a valid phone number.' });
-  const lead = { id: require('crypto').randomUUID(), name, email, phone, company, interest, consent, status: 'new', createdAt: new Date().toISOString() };
+  const finalAgentEmail = agentEmail || email;
+  const finalAgentPhone = agentPhone || phone;
+  if (!name || !finalAgentEmail || !finalAgentPhone || !candidateName || !candidateEmail || !country || !preferredService || !consent) {
+    return res.status(400).json({ error: 'Please complete all required fields and agree to share the referral information.' });
+  }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(finalAgentEmail) || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(candidateEmail)) {
+    return res.status(400).json({ error: 'Please enter valid agent and candidate email addresses.' });
+  }
+  if (finalAgentPhone.replace(/\D/g, '').length < 7 || (candidatePhone && candidatePhone.replace(/\D/g, '').length < 7)) {
+    return res.status(400).json({ error: 'Please enter valid phone numbers.' });
+  }
+  const lead = {
+    id: require('crypto').randomUUID(),
+    name, agentId, agentEmail: finalAgentEmail, agentPhone: finalAgentPhone,
+    candidateName, candidateEmail, candidatePhone, country, education, experience,
+    preferredService, notes, company, interest,
+    consent, status: 'new', createdAt: new Date().toISOString()
+  };
   try {
     const id = await saveLead(lead);
     res.status(201).json({ ok: true, id });
@@ -69,12 +99,19 @@ app.get('/api/admin/leads.csv', async (req, res) => {
   try {
     let leads;
     if (process.env.MONGODB_URI) {
-      await connectMongo();
-      leads = await leadsCollection.find({}).sort({ createdAt: -1 }).toArray();
+      try {
+        await connectMongo();
+        leads = await leadsCollection.find({}).sort({ createdAt: -1 }).toArray();
+      } catch (error) {
+        if (process.env.VERCEL) throw error;
+        leads = fs.existsSync(LEADS_FILE)
+          ? JSON.parse(fs.readFileSync(LEADS_FILE, 'utf8')).reverse()
+          : [];
+      }
     }
     else if (fs.existsSync(LEADS_FILE)) leads = JSON.parse(fs.readFileSync(LEADS_FILE, 'utf8')).reverse();
     else leads = [];
-    const columns = ['createdAt', 'name', 'email', 'phone', 'company', 'interest', 'status'];
+    const columns = ['createdAt', 'agentId', 'name', 'agentEmail', 'agentPhone', 'candidateName', 'candidateEmail', 'candidatePhone', 'country', 'education', 'experience', 'preferredService', 'notes', 'status'];
     const csvCell = value => `"${String(value ?? '').replace(/"/g, '""')}"`;
     const csv = [columns.join(','), ...leads.map(row => columns.map(col => csvCell(row[col])).join(','))].join('\r\n');
     res.setHeader('Content-Type', 'text/csv; charset=utf-8');

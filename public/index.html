@@ -4,110 +4,327 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#c82032" />
-  <meta name="description" content="Discover the WestForce Portfolio agent packet. Request the information kit and connect with our team." />
-  <title>WestForce Portfolio | Agent Information Kit</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="WestForce Canada Agent Partner Portal: explore services, partnership opportunities, agent resources, training, and referral support." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="WestForce Canada | Agent Partner Portal" />
+  <meta property="og:description" content="Build opportunities and connect international talent with Canadian professional and immigration-related services." />
+  <meta property="og:url" content="https://west-force-agent-packet.vercel.app/" />
+  <title>WestForce Canada | Agent Partner Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="WestForce Portfolio home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="WestForce Canada home">
       <span class="brand-mark" aria-hidden="true">W<span>F</span></span>
-      <span class="brand-copy">WESTFORCE <small>PORTFOLIO</small></span>
+      <span class="brand-copy">WESTFORCE <small>CANADA</small></span>
     </a>
-    <a class="header-link" href="#request">Request the agent packet <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#partnership">Partnership</a>
+      <a href="#process">How It Works</a>
+      <a href="#resources">Resources</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://west-force-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">WestForce Portfolio ↗</a>
+      <a class="nav-cta" href="#lead">Become a Partner</a>
+    </nav>
   </header>
 
-  <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> PARTNER WITH WESTFORCE</div>
-        <h1>Help people put their <span>best career</span> forward.</h1>
-        <p class="hero-intro">Explore the WestForce Portfolio agent information kit and learn how our professional portfolio services can help candidates present their skills, experience, and potential with confidence.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#request">Get the agent packet <span aria-hidden="true">→</span></a>
-          <a class="text-link" href="#inside">See what’s included <span aria-hidden="true">↓</span></a>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> AGENT PARTNER PORTAL</div>
+          <h1>Build opportunities. Create <em>partnerships.</em> Grow with WestForce Canada.</h1>
+          <p>Your trusted partner in connecting international talent with Canadian opportunities. Access professional resources, business support, and partnership opportunities.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#lead">Become an Agent <span>→</span></a>
+            <a class="button secondary" href="#resources">Explore Partner Resources</a>
+          </div>
+          <div class="trust-row"><span>✓</span> Clear processes <i></i><span>✓</span> Partner resources <i></i><span>✓</span> Direct support</div>
         </div>
-        <div class="trust-note"><span class="check-icon">✓</span> A clear overview of our services and partnership opportunity</div>
-      </div>
-      <div class="hero-visual" aria-label="Illustration of a professional information packet">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="floating-tag tag-top"><span class="tag-icon">✦</span><span><b>Career-ready</b><small>Professional presentation</small></span></div>
-        <div class="packet-card">
-          <div class="packet-top"><span class="packet-logo">WF</span><span class="packet-label">PARTNER EDITION</span></div>
-          <div class="packet-title">The Agent<br><span>Information Kit</span></div>
-          <div class="packet-rule"></div>
-          <div class="packet-lines"><i></i><i></i><i></i></div>
-          <div class="packet-bottom"><span>WESTFORCE PORTFOLIO</span><span class="maple" aria-hidden="true">✦</span></div>
-        </div>
-        <div class="floating-tag tag-bottom"><span class="tag-icon tag-red">↗</span><span><b>Built for connection</b><small>Resources for prospective partners</small></span></div>
-        <div class="hero-stamp"><span>CANADA</span><b>WF</b></div>
+        <aside class="hero-panel" aria-label="Partnership pathway overview">
+          <div class="canada-line"><span>WESTFORCE CANADA</span><b>PARTNER NETWORK</b></div>
+          <div class="pathway">
+            <div><span>01</span><p><b>Register</b><small>Begin the partner process</small></p></div>
+            <div><span>02</span><p><b>Refer</b><small>Submit a prospective client</small></p></div>
+            <div><span>03</span><p><b>Collaborate</b><small>Receive onboarding and updates</small></p></div>
+          </div>
+          <div class="maple" aria-hidden="true">✦</div>
+        </aside>
       </div>
     </section>
 
-    <section class="benefit-strip">
-      <div class="benefit-inner">
-        <div class="benefit"><span class="benefit-icon">◎</span><div><b>One clear overview</b><small>Understand the service offering</small></div></div>
-        <div class="benefit"><span class="benefit-icon">▤</span><div><b>Useful sales resources</b><small>Know what to share with prospects</small></div></div>
-        <div class="benefit"><span class="benefit-icon">↗</span><div><b>Direct follow-up</b><small>Connect with the WestForce team</small></div></div>
-      </div>
+    <section class="value-strip" aria-label="Partner benefits">
+      <div><b>01</b><span>Professional <strong>resources</strong></span></div>
+      <div><b>02</b><span>Structured <strong>onboarding</strong></span></div>
+      <div><b>03</b><span>Transparent <strong>referral process</strong></span></div>
+      <div><b>04</b><span>Responsive <strong>partner support</strong></span></div>
     </section>
 
-    <section class="inside section-wrap" id="inside">
+    <section class="section" id="about">
       <div class="section-heading">
-        <div class="eyebrow">YOUR STARTING POINT</div>
-        <h2>Everything you need to <span>get acquainted.</span></h2>
-        <p>Request the packet to learn more about WestForce Portfolio and discuss whether a partnership is right for you.</p>
+        <div class="eyebrow">ABOUT WESTFORCE</div>
+        <h2>Supporting careers and Canadian opportunities.</h2>
       </div>
-      <div class="resource-grid">
-        <article class="resource-card"><div class="resource-icon red-icon">▧</div><h3>Company & service overview</h3><p>Learn about the portfolio experience and the value it can offer job seekers and professionals.</p><span class="resource-number">01</span></article>
-        <article class="resource-card"><div class="resource-icon dark-icon">↗</div><h3>Partnership conversation</h3><p>Understand the next steps for discussing collaboration, referrals, and mutual fit.</p><span class="resource-number">02</span></article>
-        <article class="resource-card"><div class="resource-icon pale-icon">▤</div><h3>Marketing resources</h3><p>Get guidance on available information materials and how to introduce the service.</p><span class="resource-number">03</span></article>
+      <div class="about-grid">
+        <div class="about-main">
+          <p class="lead">WestForce Canada supports international talent through employment connections, career preparation, designated immigration-related services, and relevant Canadian pathway information.</p>
+          <p>WestForce Portfolio supports professional employment portfolios and career presentation. It is a separate business function from WestForce Canada’s designated immigration processes.</p>
+          <div class="purpose-grid">
+            <article><small>OUR MISSION</small><p>Help people present their qualifications and navigate appropriate Canadian pathways with clear, professional support.</p></article>
+            <article><small>OUR VISION</small><p>Build responsible connections between international talent, employers, and relevant service partners.</p></article>
+            <article><small>OUR APPROACH</small><p>Accurate information, consent-based referrals, transparent responsibilities, and practical follow-up.</p></article>
+          </div>
+        </div>
+        <aside class="distinction-card">
+          <small>SERVICE DISTINCTION</small>
+          <h3>How our services differ</h3>
+          <div><b>WestForce Canada</b><p>Immigration-related services and processes within its designated scope.</p></div>
+          <div><b>WestForce Portfolio</b><p>Professional resumes, portfolios, video resumes, and career presentation.</p></div>
+          <a class="distinction-link" href="https://west-force-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">Visit WestForce Portfolio <span aria-hidden="true">↗</span></a>
+          <p class="fine-print">External partners may deliver services that are not provided directly by WestForce Canada.</p>
+        </aside>
       </div>
     </section>
 
-    <section class="request-section" id="request">
-      <div class="request-wrap">
-        <div class="request-copy">
-          <div class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> LET’S CONNECT</div>
-          <h2>Get the agent<br>information kit.</h2>
-          <p>Share your contact details and our team can follow up with information about WestForce Portfolio and potential partnership opportunities.</p>
-          <div class="request-promise"><span>✓</span> Your details are used to respond to your request.</div>
-          <div class="contact-decoration" aria-hidden="true"><span>W</span><i></i><i></i><i></i></div>
+    <section class="section soft" id="services">
+      <div class="section-heading split">
+        <div><div class="eyebrow">SERVICES & SOLUTIONS</div><h2>Support for each stage of the journey.</h2></div>
+        <p>Services vary by eligibility and individual circumstances. No service guarantees employment, approval, or a Canadian immigration outcome.</p>
+      </div>
+      <div class="service-grid">
+        <article><span>01</span><h3>Employment & Employer Connections</h3><p>Employer matching, recruitment coordination, opportunity support, and candidate profile presentation.</p><a href="#lead">Discuss a service →</a></article>
+        <article><span>02</span><h3>Immigration Support</h3><p>Relevant pathways, work permit and permanent residency information, and process coordination where offered.</p><a href="#compliance">View responsibilities →</a></article>
+        <article><span>03</span><h3>Career Preparation</h3><p>Canadian-style ATS-ready resumes, professional portfolios, video resume coaching, 1-on-1 career coaching, skills assessment results, and interview preparation.</p><a href="#portfolio">Explore portfolio resources →</a></article>
+        <article><span>04</span><h3>Credentials & Development</h3><p>Guidance about WHMIS, Red Seal, IELTS, PSW credentials, and other relevant certifications.</p><a href="#lead">Ask about options →</a></article>
+        <article><span>05</span><h3>Additional Support</h3><p>Document verification support, relocation guidance, settlement-related support, and post-placement support where available.</p><a href="#requirements">View requirements →</a></article>
+        <article class="service-disclaimer"><span>IMPORTANT</span><h3>Service scope</h3><p>Some services may be delivered by approved external partners. Referrals do not confirm availability or guarantee an outcome.</p></article>
+      </div>
+    </section>
+
+    <section class="section portfolio-section" id="portfolio">
+      <div class="section-heading split">
+        <div><div class="eyebrow">WESTFORCE PORTFOLIO</div><h2>Your career story, together in one shareable profile.</h2></div>
+        <a class="button secondary" href="https://westforce-kit.vercel.app/" target="_blank" rel="noopener noreferrer">Explore WestForce Kit <span>↗</span></a>
+      </div>
+      <p class="portfolio-intro">WestForce Portfolio brings a candidate’s resume, video, skills, certificates, and experience together in one professional profile to share with Canadian employers.</p>
+      <div class="portfolio-items">
+        <article><span>CV</span><div><h3>ATS Resume</h3><p>Canadian-style resume prepared as a PDF.</p></div></article>
+        <article><span>▶</span><div><h3>Video Resume</h3><p>A coached two-minute introduction to help candidates present themselves.</p></div></article>
+        <article><span>%</span><div><h3>Skills Report</h3><p>TestGorilla assessment results presented with the candidate profile.</p></div></article>
+        <article><span>✓</span><div><h3>Certificates & Credentials</h3><p>IELTS, PSW, training, and professional certifications in one place.</p></div></article>
+        <article><span>↗</span><div><h3>Passcode-Protected Link</h3><p>One portfolio link that candidates can share with employers along with its passcode.</p></div></article>
+      </div>
+      <div class="portfolio-how">
+        <h3>From documents to a portfolio</h3>
+        <ol>
+          <li><b>Sign up and upload</b><span>Create an account and add documents.</span></li>
+          <li><b>Build your profile</b><span>Bring career materials together.</span></li>
+          <li><b>Set a passcode</b><span>Prepare the share link for intended viewers.</span></li>
+          <li><b>Review and share</b><span>Check your profile, then share it with employers.</span></li>
+        </ol>
+      </div>
+      <a class="sample-link" href="https://west-force-portfolio.vercel.app/portfolio/mavenzod" target="_blank" rel="noopener noreferrer">View sample portfolio <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="section" id="partnership">
+      <div class="section-heading split">
+        <div><div class="eyebrow">PARTNERSHIP OPPORTUNITIES</div><h2>Who can join our partner network?</h2></div>
+        <a class="button primary" href="#lead">Join Our Partner Network</a>
+      </div>
+      <div class="partner-grid">
+        <article><h3>Individual Referral Agents</h3><p>Connect suitable prospects and submit referrals with consent.</p><small>Receive onboarding, approved resources, and referral support.</small></article>
+        <article><h3>Immigration Consultants</h3><p>Explore complementary pathways and clearly defined referral responsibilities.</p><small>Collaboration is subject to scope and applicable authorisation.</small></article>
+        <article><h3>Education Consultants</h3><p>Introduce relevant career and employment information to suitable clients.</p><small>Begin with a partner enquiry and fit assessment.</small></article>
+        <article><h3>Recruitment Agencies</h3><p>Coordinate professional opportunities and candidate presentation.</p><small>Use approved information and referral processes.</small></article>
+        <article><h3>Business Development Partners</h3><p>Develop ethical connections and community or business introductions.</p><small>Receive a partner overview and agreed collaboration process.</small></article>
+        <article><h3>Community & Institutional Partners</h3><p>Support candidate awareness through responsible outreach.</p><small>Discuss approved materials, roles, and support needs.</small></article>
+      </div>
+    </section>
+
+    <section class="section commission" id="commission">
+      <div class="section-heading split">
+        <div><div class="eyebrow eyebrow-light">AGENT COMMISSION</div><h2>Clear, agreement-based commission policies.</h2></div>
+        <p class="white-copy">Commission details are shared with approved partners according to the applicable partnership agreement.</p>
+      </div>
+      <div class="commission-grid">
+        <article><b>01</b><h3>Eligibility</h3><p>Commission eligibility is confirmed only for approved partners under the applicable agreement.</p></article>
+        <article><b>02</b><h3>Referral attribution</h3><p>Attribution follows the approved partner rules and submission process.</p></article>
+        <article><b>03</b><h3>Calculation & milestones</h3><p><span class="placeholder">Commission percentages, amounts, and payment milestones: [To be confirmed by agreement]</span></p></article>
+        <article><b>04</b><h3>Payment schedule</h3><p><span class="placeholder">Payment dates and frequency: [To be confirmed by agreement]</span></p></article>
+        <article><b>05</b><h3>Refunds & disputes</h3><p>Adjustments, cancellation rules, and disputed referrals follow the written partnership terms.</p></article>
+        <article><b>06</b><h3>Payout procedure</h3><p>Payout instructions are provided to eligible approved partners through a verified process.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="section-heading">
+        <div class="eyebrow">HOW IT WORKS</div>
+        <h2>The complete agent referral process.</h2>
+      </div>
+      <ol class="process-list">
+        <li><span>1</span><div><b>Register as an Agent</b><small>Submit a partner enquiry.</small></div></li>
+        <li><span>2</span><div><b>Complete Verification</b><small>Provide the information required for review.</small></div></li>
+        <li><span>3</span><div><b>Receive Onboarding</b><small>Review approved roles and resources.</small></div></li>
+        <li><span>4</span><div><b>Identify Potential Clients</b><small>Use accurate and ethical outreach.</small></div></li>
+        <li><span>5</span><div><b>Submit Client Information</b><small>Share details with appropriate consent.</small></div></li>
+        <li><span>6</span><div><b>WestForce Reviews</b><small>The submission is reviewed for fit and scope.</small></div></li>
+        <li><span>7</span><div><b>Client Consultation</b><small>Onboarding follows if there is an appropriate fit.</small></div></li>
+        <li><span>8</span><div><b>Service & Updates</b><small>Relevant progress updates are communicated.</small></div></li>
+        <li><span>9</span><div><b>Commission Processing</b><small>Where applicable, under the written agreement.</small></div></li>
+      </ol>
+    </section>
+
+    <section class="section soft" id="requirements">
+      <div class="section-heading split">
+        <div><div class="eyebrow">CLIENT REQUIREMENTS</div><h2>Prepare an accurate candidate overview.</h2></div>
+        <a class="button secondary" href="/resources/candidate-checklist.txt" download>Download Checklist <span>↓</span></a>
+      </div>
+      <div class="requirements-grid">
+        <article><h3>Candidate information</h3><ul><li>Full name</li><li>Contact information</li><li>Current country of residence</li><li>Education</li><li>Work experience</li><li>Skills and occupation</li><li>Language proficiency</li><li>Career preferences</li></ul></article>
+        <article><h3>Potential documents</h3><ul><li>Resume</li><li>Educational certificates</li><li>Work experience documents</li><li>Passport information, only through an approved secure process</li><li>Language test results, if applicable</li><li>Other relevant supporting documents</li></ul></article>
+        <article class="secure-note"><h3>Secure submission notice</h3><p>Do not collect sensitive documents through this public form. Use only a secure, approved document submission process.</p><p><b>Eligibility varies</b> by immigration pathway and individual circumstances.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="resources">
+      <div class="section-heading split">
+        <div><div class="eyebrow">MARKETING RESOURCE CENTRE</div><h2>Approved content for partner conversations.</h2></div>
+        <div class="filter-row" role="group" aria-label="Filter resources">
+          <button type="button" class="active" data-filter="all">All</button>
+          <button type="button" data-filter="brochure">Brochure</button>
+          <button type="button" data-filter="portfolio">Portfolio</button>
+          <button type="button" data-filter="interview">Interview</button>
+        </div>
+      </div>
+      <div class="resource-grid" id="resource-grid">
+        <article data-category="brochure"><small>COMPANY • PDF</small><h3>WestForce Brochure</h3><p>Overview of WestForce Canada and its professional services.</p><a class="resource-link" href="/downloads/WestForce_Brochure.pdf" download>Download PDF ↓</a></article>
+        <article data-category="portfolio"><small>CAREER RESOURCE • PPTX</small><h3>WestForce Career Portfolios</h3><p>Presentation resource about career portfolio services and opportunities.</p><a class="resource-link" href="/downloads/WestForce_Career_Portfolios.pptx" download>Download PPTX ↓</a></article>
+        <article data-category="portfolio"><small>CAREER RESOURCE • PDF</small><h3>WestForce Professional Portfolio</h3><p>Guide to professional portfolios and career presentation.</p><a class="resource-link" href="/downloads/WestForce_Professional_Portfolio.pdf" download>Download PDF ↓</a></article>
+        <article data-category="interview"><small>CAREER RESOURCE • PDF</small><h3>Canada Interview Preparation Guide</h3><p>Practical interview preparation guidance for Canadian opportunities.</p><a class="resource-link" href="/downloads/WestForce_Canada_Interview_Preparation_Guide.pdf" download>Download PDF ↓</a></article>
+      </div>
+    </section>
+
+    <section class="section soft" id="training">
+      <div class="section-heading"><div class="eyebrow">AGENT TRAINING</div><h2>Start with the essentials.</h2></div>
+      <div class="training-grid">
+        <details open><summary><span>01</span> Introduction to WestForce Canada <i>+</i></summary><p>Understand the company, the partner model, and the distinction between related services.</p></details>
+        <details><summary><span>02</span> Understanding Our Services <i>+</i></summary><p>Review the service categories, eligibility considerations, and external partner distinctions.</p></details>
+        <details><summary><span>03</span> Canadian Employment Opportunities <i>+</i></summary><p>Learn how to present opportunities accurately without guaranteeing employment.</p></details>
+        <details><summary><span>04</span> Immigration Pathways <i>+</i></summary><p>Understand general concepts and refer regulated matters to appropriately authorised professionals.</p></details>
+        <details><summary><span>05</span> Identifying Potential Clients <i>+</i></summary><p>Use responsible eligibility screening and avoid unsupported promises.</p></details>
+        <details><summary><span>06</span> Introducing WestForce Services <i>+</i></summary><p>Use approved resources and explain services consistently.</p></details>
+        <details><summary><span>07</span> Submitting a Referral <i>+</i></summary><p>Collect accurate information and obtain appropriate consent before submission.</p></details>
+        <details><summary><span>08</span> Communication & Follow-up <i>+</i></summary><p>Follow the approved communication process and document next steps.</p></details>
+        <details><summary><span>09</span> Ethics & Compliance <i>+</i></summary><p>Protect privacy, avoid misrepresentation, and respect role boundaries.</p></details>
+        <details><summary><span>10</span> Commission & Policies <i>+</i></summary><p>Review the applicable written partner agreement and verified payout procedures.</p></details>
+      </div>
+    </section>
+
+    <section class="section compliance" id="compliance">
+      <div class="compliance-copy">
+        <div class="eyebrow eyebrow-light">AGENT GUIDELINES</div>
+        <h2>Professional conduct protects every partner.</h2>
+        <p>Agents support referrals and approved information sharing. They must not represent themselves as regulated immigration representatives unless legally authorised.</p>
+        <div class="disclaimer">WestForce Canada does not guarantee employment, work permit approval, LMIA approval, permanent residency, or visa approval. Immigration outcomes are subject to applicable laws, eligibility requirements, and decisions by the relevant authorities.</div>
+      </div>
+      <ul class="guideline-list">
+        <li>Provide accurate information.</li>
+        <li>Never guarantee visa, LMIA, or employment outcomes.</li>
+        <li>Do not offer regulated immigration advice or representation without legal authority.</li>
+        <li>Do not misrepresent WestForce Canada or external partners.</li>
+        <li>Obtain consent before sharing client information.</li>
+        <li>Follow applicable privacy and data protection requirements.</li>
+        <li>Use only approved marketing and sales materials.</li>
+        <li>Clearly distinguish referral activities from regulated services.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-heading"><div class="eyebrow">FREQUENTLY ASKED QUESTIONS</div><h2>Answers for prospective partners.</h2></div>
+      <div class="faq-list">
+        <details><summary>What is WestForce Canada?<i>+</i></summary><p>WestForce Canada supports international talent through employment connections, career support, designated immigration-related services, and relevant Canadian opportunity information.</p></details>
+        <details><summary>Who can become an agent?<i>+</i></summary><p>Potential partners include individual referral agents, consultants, recruitment agencies, business development partners, community organisations, and institutions.</p></details>
+        <details><summary>How can I register?<i>+</i></summary><p>Complete the partner referral form below. The WestForce team will review the enquiry and explain the next steps.</p></details>
+        <details><summary>Is there a registration fee?<i>+</i></summary><p>Any applicable fees or costs have not been published in the available project information and must be confirmed directly before participation.</p></details>
+        <details><summary>How does the referral process work?<i>+</i></summary><p>Register, complete verification, receive onboarding, obtain consent, and submit a prospective client for review.</p></details>
+        <details><summary>How are commissions calculated?<i>+</i></summary><p>Commission details are shared with approved partners according to the applicable partnership agreement.</p></details>
+        <details><summary>When are commissions paid?<i>+</i></summary><p>The payment schedule is not available in the public project information and must be confirmed in the approved agreement.</p></details>
+        <details><summary>Can agents refer clients from outside Canada?<i>+</i></summary><p>International referrals may be considered, subject to service scope, eligibility, consent, and the applicable process.</p></details>
+        <details><summary>What services can I promote?<i>+</i></summary><p>Promote only services authorised for your partner role and use approved, accurate materials.</p></details>
+        <details><summary>Can agents guarantee employment?<i>+</i></summary><p>No. Employment is subject to employer decisions, eligibility, and confirmed opportunities.</p></details>
+        <details><summary>Can agents provide immigration advice?<i>+</i></summary><p>Only legally authorised professionals may provide regulated immigration advice or representation. Referral agents must not exceed their role.</p></details>
+        <details><summary>How can I track referrals?<i>+</i></summary><p>Approved partners receive the applicable tracking process during onboarding. No public tracking system is shown in this project.</p></details>
+        <details><summary>How can I contact agent support?<i>+</i></summary><p>Use the partner enquiry form in this portal to direct your request to the WestForce team.</p></details>
+        <details><summary>What happens if a referred client is already registered?<i>+</i></summary><p>The referral should be disclosed for review. Attribution and any existing relationship are handled according to the applicable partner policy.</p></details>
+      </div>
+    </section>
+
+    <section class="lead-section" id="lead">
+      <div class="lead-inner">
+        <div class="lead-copy">
+          <div class="eyebrow eyebrow-light">BECOME A PARTNER</div>
+          <h2>Submit a prospective client.</h2>
+          <p>Share the basic referral information below. Sensitive documents should not be sent through this public form.</p>
+          <div class="support-box"><small>NEED SUPPORT?</small><p>General enquiries and partnership questions can be submitted through this form.</p></div>
         </div>
         <div class="form-card">
-          <div class="form-heading"><div><h3>Request the packet</h3><p>Fields marked with * are required.</p></div><span class="form-step">01 <i>/ 01</i></span></div>
           <form id="lead-form" novalidate>
-            <label for="name">Full name <span>*</span></label>
-            <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required maxlength="120" />
-            <div class="field-row">
-              <div class="field"><label for="email">Email address <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required maxlength="254" /></div>
-              <div class="field"><label for="phone">Phone number <span>*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 123 4567" required maxlength="40" /></div>
+            <h3>Referral information</h3>
+            <div class="form-grid">
+              <label>Agent name *<input name="agentName" autocomplete="name" required maxlength="120" /></label>
+              <label>Agent ID (if assigned)<input name="agentId" maxlength="80" /></label>
+              <label>Agent email *<input name="agentEmail" type="email" autocomplete="email" required maxlength="254" /></label>
+              <label>Agent phone *<input name="agentPhone" type="tel" autocomplete="tel" required maxlength="40" /></label>
+              <label>Candidate full name *<input name="candidateName" required maxlength="120" /></label>
+              <label>Candidate email *<input name="candidateEmail" type="email" required maxlength="254" /></label>
+              <label>Candidate phone<input name="candidatePhone" type="tel" maxlength="40" /></label>
+              <label>Country of residence *<input name="country" required maxlength="120" /></label>
+              <label>Education<input name="education" maxlength="160" /></label>
+              <label>Work experience<input name="experience" maxlength="160" /></label>
+              <label class="wide">Preferred service *
+                <select name="preferredService" required>
+                  <option value="" selected disabled>Select a service</option>
+                  <option>Employment and employer connections</option>
+                  <option>Immigration support</option>
+                  <option>Career preparation</option>
+                  <option>Credentials and professional development</option>
+                  <option>Additional support</option>
+                </select>
+              </label>
+              <label class="wide">Additional notes<textarea name="notes" maxlength="2000" rows="4"></textarea></label>
+              <label class="consent wide"><input type="checkbox" name="consent" required /><span>I confirm that I have obtained appropriate consent to share this referral information. I understand that sensitive documents must be submitted only through an approved secure process. *</span></label>
             </div>
-            <label for="company">Company / organization <small>(optional)</small></label>
-            <input id="company" name="company" type="text" autocomplete="organization" placeholder="Your company name" maxlength="160" />
-            <label for="interest">I’m interested in <span>*</span></label>
-            <select id="interest" name="interest" required>
-              <option value="" disabled selected>Select an option</option>
-              <option>Becoming a referral partner</option>
-              <option>Offering WestForce to my clients</option>
-              <option>Learning about WestForce Portfolio</option>
-              <option>Other business inquiry</option>
-            </select>
-            <label class="consent"><input type="checkbox" id="consent" name="consent" required /><span>I agree that WestForce may contact me about this request. I have read the privacy notice. <b>*</b></span></label>
-            <div class="form-error" id="form-error" role="alert" aria-live="polite"></div>
-            <button class="button button-submit" id="submit-button" type="submit">Submit request <span aria-hidden="true">→</span></button>
-            <p class="privacy-note"><span aria-hidden="true">▣</span> Your information will be handled securely and used to follow up on your inquiry.</p>
+            <div class="form-error" id="form-error" role="alert"></div>
+            <button class="button primary submit" id="submit-button" type="submit">Submit Referral <span>→</span></button>
+            <p class="privacy-note">By submitting, you agree to use only appropriate and secure communication practices.</p>
           </form>
-          <div class="success-state" id="success-state" hidden role="status" aria-live="polite"><div class="success-mark">✓</div><h3>Thanks for reaching out.</h3><p>Your request has been received. The WestForce team can follow up using the contact details you provided.</p><button class="button button-outline" id="send-another" type="button">Submit another request</button></div>
+          <div class="success-state" id="success-state" hidden role="status">
+            <div class="success-mark">✓</div><h3>Referral received.</h3>
+            <p>Your information was submitted to the WestForce lead system.</p>
+            <button class="button secondary" id="send-another" type="button">Submit another referral</button>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">W<span>F</span></span><span class="brand-copy">WESTFORCE <small>PORTFOLIO</small></span></a><p>Helping professionals present their potential.</p><span class="copyright">© <span id="year"></span> WestForce Portfolio</span></footer>
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-mark">W<span>F</span></span><span class="brand-copy">WESTFORCE <small>CANADA</small></span></a>
+    <p>Building responsible professional partnerships.</p>
+    <a class="portfolio-footer-link" href="https://west-force-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">Visit WestForce Portfolio ↗</a>
+    <a href="#top" class="back-top" aria-label="Back to top">↑</a>
+    <span>© <span id="year"></span> WestForce Canada</span>
+  </footer>
   <script src="/app.js" defer></script>
 </body>
 </html>

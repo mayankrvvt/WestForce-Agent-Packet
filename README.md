@@ -1,6 +1,6 @@
 # WestForce Agent Packet — Standalone Website
 
-A standalone, responsive landing page for the WestForce Portfolio agent information kit. It is **not connected to the existing WestForce Portfolio application** and can be deployed as its own website.
+A standalone, responsive Agent Partner Portal for WestForce Canada. It includes a clearly labelled cross-link to the [WestForce Portfolio](https://west-force-portfolio.vercel.app/) application and is deployed as a separate website.
 
 ## Features
 - Responsive desktop, tablet, and mobile layout
